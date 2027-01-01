@@ -379,6 +379,9 @@ public final class Theme {
 
         // Set the application font
         Theme.font = font;
+
+        // Update the cached application font in GUIManager
+        GUIManager.updateCachedFont();
     }
 
     /// Static {@link Graphics2D} instance for getting font metrics
