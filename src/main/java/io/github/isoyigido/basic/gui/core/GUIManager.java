@@ -1,5 +1,6 @@
 package io.github.isoyigido.basic.gui.core;
 
+import io.github.isoyigido.basic.gui.app.Theme;
 import io.github.isoyigido.basic.gui.constants.Cursors;
 import io.github.isoyigido.basic.gui.window.BasicPanel;
 import io.github.isoyigido.basic.gui.window.ScreenConfig;
@@ -131,6 +132,17 @@ public final class GUIManager {
         backgroundColor = color;
     }
 
+    /// The default font size of the application
+    private static final float DEFAULT_FONT_SIZE = 24.0f;
+
+    /// The current text font of the application (cached for performance)
+    private static Font font = Theme.getFont(DEFAULT_FONT_SIZE);
+
+    /// Updates the cached application font.
+    public static void updateCachedFont() {
+        font = Theme.getFont(DEFAULT_FONT_SIZE);
+    }
+
     /// Forwards the render call to the current GUI, the global overlay, and active alerts.
     /// @param g the graphics context to render on
     public static void render(Graphics2D g) {
@@ -139,6 +151,9 @@ public final class GUIManager {
 
         // Fill the background with the background color
         g.fillRect(0, 0, ScreenConfig.screenWidth, ScreenConfig.screenHeight);
+
+        // Set the font to the cached application font
+        g.setFont(font);
 
         // Render the current GUI
         currentGUI.render(g);
