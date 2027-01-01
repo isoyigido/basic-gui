@@ -6,6 +6,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import java.awt.*;
+import java.awt.image.BufferedImage;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Objects;
@@ -379,5 +380,20 @@ public final class Theme {
 
         // Set the application font
         Theme.font = font;
+    }
+
+    /// Static {@link Graphics2D} instance for getting font metrics
+    private static final Graphics2D G2D = new BufferedImage(1, 1, BufferedImage.TYPE_INT_ARGB).createGraphics();
+
+    /// Returns the font metrics for the given text font.
+    /// @param font the text font
+    /// @return the font metrics for the given text font
+    /// @apiNote A `getFontMetrics` method that returns the font metrics for the current text font
+    ///          of the application has intentionally not been provided in order to avoid accidental
+    ///          mismatch between the used font and the font metrics in terms of font size and style.
+    /// @see FontMetrics
+    /// @see Font
+    public static FontMetrics getFontMetrics(Font font) {
+        return G2D.getFontMetrics(font);
     }
 }
