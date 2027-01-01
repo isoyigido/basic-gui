@@ -1,3 +1,18 @@
+## [0.10.0](https://github.com/isoyigido/basic-gui/compare/0.9.3...0.10.0) (2027-01-01)
+
+### Features
+
+* **app:** add getFontMetrics method to Theme ([482eb85](https://github.com/isoyigido/basic-gui/commit/482eb856d234a34cc2997cdeefe31db79e9dae5c))
+* **core:** set the font to the application font in the rendering loop ([45b8bad](https://github.com/isoyigido/basic-gui/commit/45b8bad3871323ea4c9480bc97476e3ecfe649d7))
+
+### Bug Fixes
+
+* **app:** make parseHex method private in Theme ([a8c0134](https://github.com/isoyigido/basic-gui/commit/a8c01345e110b1c9ba96980595a41182934b92ac))
+
+### Performance Improvements
+
+* **window:** use LockSupport.parkNanos to prevent busy-waiting ([7d22e90](https://github.com/isoyigido/basic-gui/commit/7d22e905b8d74602b366b7e366c8c3595a1aade7))
+
 ## [0.9.3](https://github.com/isoyigido/basic-gui/compare/0.9.2...0.9.3) (2026-09-06)
 
 ### Bug Fixes
