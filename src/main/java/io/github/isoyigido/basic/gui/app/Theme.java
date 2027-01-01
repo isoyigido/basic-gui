@@ -218,7 +218,7 @@ public final class Theme {
     /// @param valueString the {@link String} representation of the hexadecimal color value
     /// @return an {@link Optional} containing the parsed {@link Color},
     ///         or an empty {@link Optional} if the {@link String} representation of the hexadecimal value is invalid
-    public static Optional<Color> parseHex(String valueString) {
+    private static Optional<Color> parseHex(String valueString) {
         try {
             // Remove surrounding whitespace and convert to lowercase
             valueString = valueString.strip().toLowerCase();
