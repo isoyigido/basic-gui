@@ -12,9 +12,6 @@ import java.util.Objects;
 /// under language codes, and the method {@link #setLanguage(String)} to set the language to the given registered
 /// language code. The set translations can be accessed via {@link #get(String)}, which returns the translated text
 /// for the given translation key.
-/// @see #register(String, String...)
-/// @see #setLanguage(String)
-/// @see #get(String)
 public final class Translator {
     /// Private constructor to prevent instantiation
     private Translator() {

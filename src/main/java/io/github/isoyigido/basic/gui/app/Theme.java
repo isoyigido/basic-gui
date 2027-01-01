@@ -15,10 +15,9 @@ import java.util.Optional;
 /// Stores application appearance. Provides the method {@link #registerColorTheme(String, String...)} to register
 /// color theme JSON files, and the method {@link #setColorTheme(String)} to set the color theme from the registered
 /// color themes. The colors of set color themes can be accessed via {@link #getColor(String)}, which returns the
-/// corresponding color for the given color key.
-/// @see #registerColorTheme(String, String...)
-/// @see #setColorTheme(String)
-/// @see #getColor(String)
+/// corresponding color for the given color key. Provides the method {@link #setFont(Font)} to set the text font
+/// of the application, and the methods {@link #getFont(float)} and {@link #getFont(float, boolean, boolean)} to get
+/// the set font. The method {@link #getFontMetrics(Font)} should be used to get the font metrics for a font.
 public final class Theme {
     /// Private constructor to prevent instantiation
     private Theme() {
